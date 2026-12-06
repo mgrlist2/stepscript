@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My To-Do List — HTML &amp; CSS only</title>
+  <meta name="description" content="A simple to-do list app built with HTML and CSS only — no JavaScript." />
+  <link rel="stylesheet" href="todo.css" />
+</head>
+<body>
+  <main class="todo-app">
+    <!-- --- App Header --- -->
+    <header class="todo-header">
+      <div class="todo-heading">
+        <span class="todo-logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" role="presentation">
+            <path d="M3 6h11M3 12h11M3 18h7" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" />
+            <path d="M17 15.5l2 2 4-4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+          </svg>
+        </span>
+        <div class="todo-title-block">
+          <h1>My To-Do List</h1>
+          <p class="todo-subtitle">Tick a task to complete it, then filter with the tabs below.</p>
+        </div>
+      </div>
+      <span class="todo-badge">6 tasks</span>
+    </header>
+
+    <!-- --- Add Task Bar (visual only: adding items needs JavaScript) --- -->
+    <div class="todo-add">
+      <label class="visually-hidden" for="new-task">New task</label>
+      <input class="todo-add-input" id="new-task" type="text" placeholder="What needs to be done?" autocomplete="off" />
+      <span class="todo-add-btn" aria-hidden="true">+</span>
+    </div>
+    <p class="todo-hint">This demo is HTML &amp; CSS only, so the field is decorative — the pre-loaded tasks below are interactive.</p>
+
+    <!-- --- Filters (radio buttons styled as pills) --- -->
+    <fieldset class="todo-filters">
+      <legend class="visually-hidden">Filter tasks</legend>
+
+      <input class="todo-filter-input" type="radio" name="todo-filter" id="filter-all" checked />
+      <label class="todo-filter" for="filter-all">All <span class="todo-filter-count">6</span></label>
+
+      <input class="todo-filter-input" type="radio" name="todo-filter" id="filter-active" />
+      <label class="todo-filter" for="filter-active">To do <span class="todo-filter-count">4</span></label>
+
+      <input class="todo-filter-input" type="radio" name="todo-filter" id="filter-done" />
+      <label class="todo-filter" for="filter-done">Done <span class="todo-filter-count">2</span></label>
+    </fieldset>
+
+    <!-- --- Task List --- -->
+    <ul class="todo-list">
+      <li class="todo-item">
+        <input class="todo-checkbox" type="checkbox" id="task-1" />
+        <label class="todo-label" for="task-1">
+          <span class="todo-check" aria-hidden="true"></span>
+          <span class="todo-body">
+            <span class="todo-text">Reply to the StepScripts sponsor email</span>
+            <span class="todo-meta">
+              <span class="todo-chip todo-chip--high">High</span>
+              <span class="todo-due">Today · 4:00 PM</span>
+            </span>
+          </span>
+        </label>
+      </li>
+
+      <li class="todo-item">
+        <input class="todo-checkbox" type="checkbox" id="task-2" />
+        <label class="todo-label" for="task-2">
+          <span class="todo-check" aria-hidden="true"></span>
+          <span class="todo-body">
+            <span class="todo-text">Record the Adopt Me script walkthrough</span>
+            <span class="todo-meta">
+              <span class="todo-chip todo-chip--high">High</span>
+              <span class="todo-due">Today · 7:30 PM</span>
+            </span>
+          </span>
+        </label>
+      </li>
+
+      <li class="todo-item">
+        <input class="todo-checkbox" type="checkbox" id="task-3" />
+        <label class="todo-label" for="task-3">
+          <span class="todo-check" aria-hidden="true"></span>
+          <span class="todo-body">
+            <span class="todo-text">Write titles and thumbnails for the Fisch update</span>
+            <span class="todo-meta">
+              <span class="todo-chip todo-chip--medium">Medium</span>
+              <span class="todo-due">Tomorrow</span>
+            </span>
+          </span>
+        </label>
+      </li>
+
+      <li class="todo-item">
+        <input class="todo-checkbox" type="checkbox" id="task-4" />
+        <label class="todo-label" for="task-4">
+          <span class="todo-check" aria-hidden="true"></span>
+          <span class="todo-body">
+            <span class="todo-text">Fix the mobile nav drawer on the video page</span>
+            <span class="todo-meta">
+              <span class="todo-chip todo-chip--medium">Medium</span>
+              <span class="todo-due">Thu · 10:00 AM</span>
+            </span>
+          </span>
+        </label>
+      </li>
+
+      <li class="todo-item">
+        <input class="todo-checkbox" type="checkbox" id="task-5" checked />
+        <label class="todo-label" for="task-5">
+          <span class="todo-check" aria-hidden="true"></span>
+          <span class="todo-body">
+            <span class="todo-text">Upload the Blade Ball tier list short</span>
+            <span class="todo-meta">
+              <span class="todo-chip todo-chip--low">Low</span>
+              <span class="todo-due">Yesterday</span>
+            </span>
+          </span>
+        </label>
+      </li>
+
+      <li class="todo-item">
+        <input class="todo-checkbox" type="checkbox" id="task-6" checked />
+        <label class="todo-label" for="task-6">
+          <span class="todo-check" aria-hidden="true"></span>
+          <span class="todo-body">
+            <span class="todo-text">Back up the SQLite database</span>
+            <span class="todo-meta">
+              <span class="todo-chip todo-chip--low">Low</span>
+              <span class="todo-due">Yesterday</span>
+            </span>
+          </span>
+        </label>
+      </li>
+    </ul>
+
+    <!-- --- Footer Note --- -->
+    <footer class="todo-footer">
+      <p>
+        <strong>Pure HTML &amp; CSS</strong> — ticking tasks and switching filters is 100% CSS
+        (<code>:checked</code> + <code>:has()</code>). Adding or removing tasks needs a little JavaScript.
+      </p>
+    </footer>
+  </main>
+</body>
+</html>

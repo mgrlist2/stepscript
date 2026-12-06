@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 420" fill="none">
+  <defs>
+    <linearGradient id="banner-bg" x1="0" y1="0" x2="1600" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0714"/>
+      <stop offset="45%" stop-color="#3C1B66"/>
+      <stop offset="100%" stop-color="#653294"/>
+    </linearGradient>
+    <linearGradient id="aurora" x1="150" y1="50" x2="1450" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4158D0" stop-opacity="0.42"/>
+      <stop offset="50%" stop-color="#C850C0" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FFCC70" stop-opacity="0.28"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="420" fill="url(#banner-bg)"/>
+  <rect width="1600" height="420" fill="url(#grid)"/>
+  <ellipse cx="320" cy="110" rx="340" ry="180" fill="url(#aurora)"/>
+  <ellipse cx="1280" cy="300" rx="380" ry="200" fill="#F90018" fill-opacity="0.16"/>
+  <path d="M1260 280 H1310 V225 H1365 V170 H1425" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1425" cy="170" r="12" fill="#F90018" fill-opacity="0.65"/>
+</svg>
+

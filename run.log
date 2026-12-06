@@ -1,0 +1,584 @@
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:5000
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: C:\Users\Step\.gemini\antigravity\scratch\stepscripts
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request GET https://www.youtube.com/@step003
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request GET https://www.youtube.com/@step003
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 215.9919ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 225.6312ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request GET https://www.youtube.com/feeds/videos.xml?channel_id=UCGigw78ZHxmoW4oRlar7N7A
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request GET https://www.youtube.com/feeds/videos.xml?channel_id=UCGigw78ZHxmoW4oRlar7N7A
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 219.2314ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 219.3488ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/aRZt_NqlI7s/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/aRZt_NqlI7s/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 90.4824ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 90.5614ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/1kJdwQBsH9c/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/1kJdwQBsH9c/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 33.919ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 33.9965ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/UUQTItXG_ww/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/UUQTItXG_ww/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 38.105ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 38.1732ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/Ij8wBz6nH6U/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/Ij8wBz6nH6U/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 37.0246ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 37.0896ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/699RJjXo6YY/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/699RJjXo6YY/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 32.0881ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 32.1652ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/Ac-5r1ra27k/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/Ac-5r1ra27k/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 37.4832ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 37.5554ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/61LMG5SPbM0/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/61LMG5SPbM0/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 34.2654ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 34.3237ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/CzE18t522bk/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/CzE18t522bk/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 12.4916ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 12.5782ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/8PlpPD7ZNDo/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/8PlpPD7ZNDo/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 38.0432ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 38.1476ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/SuWWlHwbU6s/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/SuWWlHwbU6s/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 34.4006ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 34.4656ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/zl-VkmEPyck/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/zl-VkmEPyck/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 9.1014ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 9.1659ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/ghjXloq60pA/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/ghjXloq60pA/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 35.6648ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 35.7147ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/ZHplM5jRUUg/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/ZHplM5jRUUg/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 32.7646ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 32.8233ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/Megrp-n4IRU/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/Megrp-n4IRU/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 42.2314ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 42.2914ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/N05Lb-WA8nc/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/N05Lb-WA8nc/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 32.1004ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 32.1502ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request GET https://www.youtube.com/channel/UCGigw78ZHxmoW4oRlar7N7A/videos
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request GET https://www.youtube.com/channel/UCGigw78ZHxmoW4oRlar7N7A/videos
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 93.892ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 93.9438ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request GET https://www.youtube.com/watch?v=1-HSJ6uyZ_w
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request GET https://www.youtube.com/watch?v=1-HSJ6uyZ_w
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 95.0143ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 95.1034ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/1-HSJ6uyZ_w/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/1-HSJ6uyZ_w/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 10.4482ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 10.9754ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request GET https://www.youtube.com/watch?v=JlbxAaACY2s
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request GET https://www.youtube.com/watch?v=JlbxAaACY2s
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 93.3053ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 93.3507ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/JlbxAaACY2s/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/JlbxAaACY2s/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 8.6705ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 8.7844ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request GET https://www.youtube.com/watch?v=hE_XbZKK1JA
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request GET https://www.youtube.com/watch?v=hE_XbZKK1JA
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 89.7413ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 89.7989ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/hE_XbZKK1JA/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/hE_XbZKK1JA/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 33.5185ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 33.5829ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request GET https://www.youtube.com/watch?v=vjiYVC_PdjQ
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request GET https://www.youtube.com/watch?v=vjiYVC_PdjQ
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 93.9933ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 94.0521ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/vjiYVC_PdjQ/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/vjiYVC_PdjQ/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 41.0559ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 41.1201ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request GET https://www.youtube.com/watch?v=xRpxl8xZcMg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request GET https://www.youtube.com/watch?v=xRpxl8xZcMg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 88.3814ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 88.4687ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/xRpxl8xZcMg/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/xRpxl8xZcMg/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 35.9497ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 36.0411ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request GET https://www.youtube.com/watch?v=qfsz-jdYVtY
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request GET https://www.youtube.com/watch?v=qfsz-jdYVtY
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 85.2626ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 85.3159ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/qfsz-jdYVtY/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/qfsz-jdYVtY/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 35.8763ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 35.9331ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request GET https://www.youtube.com/watch?v=sGov0jOdJ6g
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request GET https://www.youtube.com/watch?v=sGov0jOdJ6g
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 101.6282ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 101.693ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/sGov0jOdJ6g/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/sGov0jOdJ6g/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 32.6855ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 32.7449ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request GET https://www.youtube.com/watch?v=knB6d3MLIKU
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request GET https://www.youtube.com/watch?v=knB6d3MLIKU
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 87.274ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 87.3157ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/knB6d3MLIKU/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/knB6d3MLIKU/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 42.2083ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 42.2673ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request GET https://www.youtube.com/watch?v=FUsnfoA9_Fw
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request GET https://www.youtube.com/watch?v=FUsnfoA9_Fw
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 80.7201ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 80.7571ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/FUsnfoA9_Fw/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/FUsnfoA9_Fw/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 35.1851ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 35.2296ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request GET https://www.youtube.com/@step003
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request GET https://www.youtube.com/@step003
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 138.6946ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 138.8303ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request GET https://www.youtube.com/feeds/videos.xml?channel_id=UCGigw78ZHxmoW4oRlar7N7A
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request GET https://www.youtube.com/feeds/videos.xml?channel_id=UCGigw78ZHxmoW4oRlar7N7A
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 529.6309ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 529.6777ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/aRZt_NqlI7s/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/aRZt_NqlI7s/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 81.7654ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 81.8078ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/1kJdwQBsH9c/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/1kJdwQBsH9c/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 40.8275ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 40.8607ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/UUQTItXG_ww/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/UUQTItXG_ww/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 37.1866ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 37.4878ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/Ij8wBz6nH6U/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/Ij8wBz6nH6U/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 10.3607ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 10.4528ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/699RJjXo6YY/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/699RJjXo6YY/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 8.8311ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 8.8671ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/Ac-5r1ra27k/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/Ac-5r1ra27k/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 9.0569ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 9.0923ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/61LMG5SPbM0/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/61LMG5SPbM0/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 11.5181ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 11.5435ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/CzE18t522bk/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/CzE18t522bk/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 11.0068ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 11.046ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/8PlpPD7ZNDo/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/8PlpPD7ZNDo/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 10.3222ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 10.3487ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/SuWWlHwbU6s/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/SuWWlHwbU6s/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 8.7844ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 8.8143ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/zl-VkmEPyck/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/zl-VkmEPyck/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 8.5813ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 8.6148ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/ghjXloq60pA/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/ghjXloq60pA/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 8.7717ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 8.7998ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/ZHplM5jRUUg/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/ZHplM5jRUUg/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 11.1245ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 11.1546ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/Megrp-n4IRU/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/Megrp-n4IRU/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 10.6368ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 10.668ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/N05Lb-WA8nc/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/N05Lb-WA8nc/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 9.0965ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 9.1272ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request GET https://www.youtube.com/channel/UCGigw78ZHxmoW4oRlar7N7A/videos
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request GET https://www.youtube.com/channel/UCGigw78ZHxmoW4oRlar7N7A/videos
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 99.7188ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 99.7952ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request GET https://www.youtube.com/watch?v=1-HSJ6uyZ_w
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request GET https://www.youtube.com/watch?v=1-HSJ6uyZ_w
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 86.2526ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 86.2871ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/1-HSJ6uyZ_w/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/1-HSJ6uyZ_w/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 8.4407ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 8.4794ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request GET https://www.youtube.com/watch?v=JlbxAaACY2s
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request GET https://www.youtube.com/watch?v=JlbxAaACY2s
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 97.539ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 97.5632ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/JlbxAaACY2s/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/JlbxAaACY2s/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 12.5982ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 12.6618ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request GET https://www.youtube.com/watch?v=hE_XbZKK1JA
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request GET https://www.youtube.com/watch?v=hE_XbZKK1JA
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 99.6536ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 99.7134ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/hE_XbZKK1JA/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/hE_XbZKK1JA/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 9.3925ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 9.4382ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request GET https://www.youtube.com/watch?v=vjiYVC_PdjQ
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request GET https://www.youtube.com/watch?v=vjiYVC_PdjQ
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 80.9514ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 80.9935ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/vjiYVC_PdjQ/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/vjiYVC_PdjQ/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 10.6427ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 10.6765ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request GET https://www.youtube.com/watch?v=xRpxl8xZcMg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request GET https://www.youtube.com/watch?v=xRpxl8xZcMg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 101.7825ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 101.8083ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/xRpxl8xZcMg/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/xRpxl8xZcMg/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 8.9647ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 8.9981ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request GET https://www.youtube.com/watch?v=qfsz-jdYVtY
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request GET https://www.youtube.com/watch?v=qfsz-jdYVtY
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 92.254ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 92.2851ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/qfsz-jdYVtY/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/qfsz-jdYVtY/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 8.7449ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 8.7764ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request GET https://www.youtube.com/watch?v=sGov0jOdJ6g
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request GET https://www.youtube.com/watch?v=sGov0jOdJ6g
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 82.6912ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 82.7199ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/sGov0jOdJ6g/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/sGov0jOdJ6g/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 13.3645ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 13.3946ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request GET https://www.youtube.com/watch?v=knB6d3MLIKU
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request GET https://www.youtube.com/watch?v=knB6d3MLIKU
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 115.7509ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 115.7729ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/knB6d3MLIKU/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/knB6d3MLIKU/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 10.313ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 10.3448ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request GET https://www.youtube.com/watch?v=FUsnfoA9_Fw
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request GET https://www.youtube.com/watch?v=FUsnfoA9_Fw
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 109.5786ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 109.633ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[100]
+      Start processing HTTP request HEAD https://i.ytimg.com/vi/FUsnfoA9_Fw/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[100]
+      Sending HTTP request HEAD https://i.ytimg.com/vi/FUsnfoA9_Fw/maxresdefault.jpg
+info: System.Net.Http.HttpClient.YouTube.ClientHandler[101]
+      Received HTTP response headers after 10.4382ms - 200
+info: System.Net.Http.HttpClient.YouTube.LogicalHandler[101]
+      End processing HTTP request after 10.471ms - 200
